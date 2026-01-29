@@ -1,0 +1,28 @@
+# Resume Placeholder Instructions
+
+## Resume Requirements:
+- **File Name:** Santosh_Biradar_Resume.pdf
+- **File Format:** PDF only
+- **Maximum File Size:** 5MB
+- **Usage:** Download link in hero section
+
+## How to Add Resume:
+1. Create your resume as a PDF file
+2. Name it exactly: `Santosh_Biradar_Resume.pdf`
+3. Place it in the `src/assets/` folder
+4. The download link in the hero section will automatically use this file
+
+## Resume Content Guidelines:
+- **Professional Format:** Clean, readable layout
+- **Contact Information:** Include your email and LinkedIn
+- **Skills Section:** Highlight technical skills
+- **Experience:** Detail your work experience
+- **Education:** Include relevant education
+- **Projects:** Showcase your portfolio projects
+- **Length:** 1-2 pages recommended
+
+## File Naming Convention:
+- Use your full name for clarity
+- Include "Resume" or "CV" in the filename
+- Use underscores instead of spaces
+- Example: `Santosh_Biradar_Resume.pdf`

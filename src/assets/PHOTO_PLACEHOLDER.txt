@@ -1,0 +1,43 @@
+# Profile Photo Placeholder Instructions
+
+## Photo Requirements:
+- **File Name:** profile-photo-placeholder.jpg
+- **File Format:** JPG, PNG, or WebP
+- **Recommended Size:** 400x400 pixels (square aspect ratio)
+- **Maximum File Size:** 2MB
+- **Usage:** Hero section profile photo
+
+## Photo Specifications:
+- **Dimensions:** Minimum 300x300px, Maximum 800x800px
+- **Aspect Ratio:** Square (1:1) recommended
+- **Quality:** High resolution, professional appearance
+- **Background:** Plain or transparent preferred
+- **Format:** JPEG for photos, PNG for graphics with transparency
+
+## How to Add Profile Photo:
+1. Prepare your professional photo
+2. Resize to 400x400 pixels (square)
+3. Save as JPG format with good quality
+4. Name the file: `profile-photo-placeholder.jpg`
+5. Place it in the `src/assets/` folder
+6. The hero section will automatically display your photo
+
+## Photo Guidelines:
+- **Professional Headshot:** Clear, well-lit face photo
+- **Business Attire:** Professional clothing
+- **Neutral Background:** Avoid busy backgrounds
+- **Good Lighting:** Well-lit, no harsh shadows
+- **High Quality:** Sharp, clear image
+- **Recent Photo:** Current appearance
+
+## File Naming Convention:
+- Use descriptive name for clarity
+- Include "profile" or "photo" in filename
+- Use hyphens or underscores for spaces
+- Example: `profile-photo-placeholder.jpg`
+
+## Display Settings:
+- **Hero Section:** Circular crop, 192x192px display
+- **Hover Effect:** Slight zoom on mouse hover
+- **Fallback:** SVG icon if image fails to load
+- **Responsive:** Scales appropriately on all devices
